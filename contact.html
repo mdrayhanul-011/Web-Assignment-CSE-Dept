@@ -1,0 +1,55 @@
+<div class="border-t border-brand-blue/30 text-center py-6 text-sm">
+                <p>&copy; 2025 Department of Computer Science &amp; Engineering,
+                    University of Barishal. All rights reserved.</p>
+                <div class="mt-2 flex justify-center gap-4">
+                    <a href="#" class="hover:text-brand-yellow">Privacy
+                        Policy</a>
+                    <a href="#" class="hover:text-brand-yellow">Terms of
+                        Service</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Custom utilities -->
+        <style>
+      .nav-link { @apply px-3 py-2 rounded-lg text-sm font-medium text-brand-white hover:bg-brand-green transition; }
+      .nav-link-active { @apply px-3 py-2 rounded-lg text-sm font-semibold bg-brand-yellow text-brand-navy; }
+      .mobile-link { @apply block px-3 py-2 rounded-lg text-sm font-medium text-brand-white/90 hover:bg-white/10 transition; }
+      .footer-link { @apply text-brand-white/80 hover:text-brand-yellow transition; }
+      .social-icon { @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-white/10 hover:bg-brand-green transition; }
+    </style>
+
+        <!-- Toggle script -->
+        <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const iconOpen = document.getElementById('iconOpen');
+      const iconClose = document.getElementById('iconClose');
+
+      function toggleMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+        iconOpen.classList.toggle('hidden');
+        iconClose.classList.toggle('hidden');
+      }
+
+      menuBtn?.addEventListener('click', toggleMenu);
+
+      // Close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+          toggleMenu();
+        }
+      });
+
+      // Close when clicking a link (optional)
+      mobileMenu?.querySelectorAll('a').forEach((a) => {
+        a.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) toggleMenu();
+        });
+      });
+    </script>
+
+    </body>
+</html>
