@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CSE BU — Tailwind</title>
+
+        <!-- Google Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+            rel="stylesheet" />
+
+        <!-- Tailwind CSS (CDN) -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "ui-sans-serif", "system-ui"],
+            },
+            colors: {
+              brand: {
+                green: "#10b24e",
+                navy: "#020243",
+                blue: "#0d2054",
+                yellow: "#fbd500",
+                white: "#ffffff"
+              },
+            },
+            boxShadow: {
+              soft: "0 10px 25px -10px rgba(0,0,0,0.15)",
+            },
+          },
+        },
+        darkMode: 'class',
+      };
+    </script>
+
+        <!-- Font Awesome -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <header
+            class="border-b border-brand-blue/20 bg-brand-navy text-brand-white">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4">
+                <div class="flex gap-6 items-center">
+                    <!-- Logo -->
+                    <a href="#" class="flex items-center gap-3">
+                        <img src="img/ulogo.png" alt="University Logo"
+                            class="w-14 h-14 rounded-full shadow-soft" />
+                    </a>
+                    <!-- Title -->
+                    <div class>
+                        <h1 class="text-lg sm:text-xl font-semibold">University
+                            of
+                            Barishal</h1>
+                        <h2 class="text-sm sm:text-base">Dept. of Computer
+                            Science &amp;
+                            Engineering</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <!-- Header Actions -->
+                    <div class="flex justify-end items-center py-1 gap-3">
+                        <a href="#contact"
+                            class="px-4 py-2 text-sm border border-brand-white rounded-xl hover:bg-brand-green hover:text-brand-white transition">Contact
+                            Us</a>
+                        <a href="#login"
+                            class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-yellow text-brand-navy hover:bg-yellow-400 transition shadow-soft">Login</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+        <nav class="bg-brand-blue text-white sticky top-0 z-40">
+            <div class="max-w-7xl mx-auto py-2 px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between py-3">
+                    <a
+                        class="text-lg font-bold tracking-wide text-brand-yellow"
+                        href="#">CSE BU</a>
+
+                    <!-- Mobile menu button -->
+                    <button
+                        id="menuBtn"
+                        class="lg:hidden inline-flex items-center gap-2 px-3 py-2 rounded-lg text-brand-white/90 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-brand-yellow"
+                        aria-controls="mobileMenu"
+                        aria-expanded="false"
+                        aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars" id="iconOpen"></i>
+                        <i class="fa-solid fa-xmark hidden"
+                            id="iconClose"></i>
+                    </button>
+
+                    <!-- Desktop Menu -->
+                    <ul class="hidden lg:flex items-center gap-2">
+                        <li><a
+                                class="nav-link-active  hover:text-green-500 "
+                                href="index.html">Home</a></li>
+                        <li><a class="nav-link hover:text-green-500 "
+                                href="about.html">About
+                                Us</a></li>
+                        <li><a class="nav-link hover:text-green-500 "
+                                href="faculty.html">Faculty</a></li>
+                        <li><a class="nav-link hover:text-green-500 "
+                                href="notice.html">Notice</a></li>
+                        <li><a class="nav-link hover:text-green-500 "
+                                href="events.html">Events</a></li>
+                        <li>
+                            <a class="hover:text-green-500"
+                                href="publication.html">Publication</a>
+                        </li>
+                        <li><a
+                                class="nav-link  hover:text-green-500 bg-brand-white text-brand-blue px-4 py-1 rounded-lg "
+                                href="research.html">Research</a></li>
+                        <li><a class="nav-link hover:text-green-500"
+                                href="academics.html">Academics</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mobile Menu (collapsible) -->
+            <div id="mobileMenu"
+                class="lg:hidden hidden border-t border-white/10 bg-brand-blue">
+                <ul
+                    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 grid gap-1">
+                    <li><a
+                            class="nav-link-active hover:text-green-500 "
+                            href="index.html">Home</a></li>
+                    <li><a class="nav-link hover:text-green-500 "
+                            href="about.html">About
+                            Us</a></li>
+                    <li><a class="nav-link hover:text-green-500 "
+                            href="faculty.html">Faculty</a></li>
+                    <li><a class="nav-link hover:text-green-500 "
+                            href="notice.html">Notice</a></li>
+                    <li><a class="nav-link hover:text-green-500 "
+                            href="events.html">Events</a></li>
+                    <li><a class="nav-link hover:text-green-500 "
+                            href="publication.html">Publication</a></li>
+                    <li><a
+                            class="nav-link hover:text-green-500 bg-brand-white text-brand-blue px-4 py-1 rounded-lg"
+                            href="research.html">Research</a></li>
+                    <li><a class="nav-link hover:text-green-500"
+                            href="academics.html">Academics</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- Hero -->
+            <section
+                class="relative bg-cover bg-center bg-no-repeat min-h-[50vh] flex items-center"
+                style="background-image: url('img/research-hero.jpg');">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div
+                    class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+                    <h1
+                        class="text-3xl sm:text-5xl font-extrabold leading-tight">Research</h1>
+                    <p class="mt-3 text-lg sm:text-xl text-zinc-200">
+                        Discover cutting-edge research projects, collaborations,
+                        and innovations led by our faculty and students.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Research Projects -->
+            <section class="py-16 bg-white text-brand-blue">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                    <!-- Section Title -->
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl sm:text-4xl font-bold">Ongoing
+                            Research Projects</h2>
+                        <p class="mt-3 text-zinc-600">
+                            From artificial intelligence to IoT, our department
+                            is at the forefront of technology-driven research.
+                        </p>
+                    </div>
+
+                    <!-- Research Grid -->
+                    <div class="grid md:grid-cols-2 gap-8">
+
+                        <!-- Research Card -->
+                        <article
+                            class="p-6 rounded-2xl border border-zinc-200 hover:shadow-lg transition">
+                            <h3
+                                class="text-xl font-semibold text-brand-blue hover:text-brand-green transition">
+                                AI for Healthcare Diagnostics
+                            </h3>
+                            <p class="mt-2 text-sm text-zinc-500">Led by: Dr.
+                                Rahman | Duration: 2023–2025</p>
+                            <p class="mt-3 text-zinc-600">
+                                This project explores deep learning models for
+                                disease prediction and automated diagnosis,
+                                with a focus on medical imaging and low-cost
+                                health solutions.
+                            </p>
+                            <div class="mt-4 flex items-center gap-3">
+                                <a href="#"
+                                    class="inline-flex items-center gap-2 text-sm px-3 py-1.5 rounded-lg border border-zinc-200 hover:bg-zinc-50">
+                                    <i class="fa-solid fa-microscope"></i> Learn
+                                    More
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Research Card -->
+                        <article
+                            class="p-6 rounded-2xl border border-zinc-200 hover:shadow-lg transition">
+                            <h3
+                                class="text-xl font-semibold text-brand-blue hover:text-brand-green transition">
+                                IoT-based Smart City Solutions
+                            </h3>
+                            <p class="mt-2 text-sm text-zinc-500">Led by: Prof.
+                                Akter | Duration: 2022–2024</p>
+                            <p class="mt-3 text-zinc-600">
+                                Developing scalable IoT infrastructure for smart
+                                energy, waste management,
+                                and real-time city monitoring, in collaboration
+                                with local authorities.
+                            </p>
+                            <div class="mt-4 flex items-center gap-3">
+                                <a href="#"
+                                    class="inline-flex items-center gap-2 text-sm px-3 py-1.5 rounded-lg border border-zinc-200 hover:bg-zinc-50">
+                                    <i class="fa-solid fa-microscope"></i> Learn
+                                    More
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Research Card -->
+                        <article
+                            class="p-6 rounded-2xl border border-zinc-200 hover:shadow-lg transition">
+                            <h3
+                                class="text-xl font-semibold text-brand-blue hover:text-brand-green transition">
+                                Renewable Energy and Green Computing
+                            </h3>
+                            <p class="mt-2 text-sm text-zinc-500">Led by: Dr.
+                                Chowdhury | Duration: 2023–2026</p>
+                            <p class="mt-3 text-zinc-600">
+                                Investigating energy-efficient computing and
+                                sustainable energy models
+                                to reduce carbon footprints in IT
+                                infrastructure.
+                            </p>
+                            <div class="mt-4 flex items-center gap-3">
+                                <a href="#"
+                                    class="inline-flex items-center gap-2 text-sm px-3 py-1.5 rounded-lg border border-zinc-200 hover:bg-zinc-50">
+                                    <i class="fa-solid fa-microscope"></i> Learn
+                                    More
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Research Card -->
+                        <article
+                            class="p-6 rounded-2xl border border-zinc-200 hover:shadow-lg transition">
+                            <h3
+                                class="text-xl font-semibold text-brand-blue hover:text-brand-green transition">
+                                Cybersecurity and Blockchain Systems
+                            </h3>
+                            <p class="mt-2 text-sm text-zinc-500">Led by: Dr.
+                                Hasan | Duration: 2021–2024</p>
+                            <p class="mt-3 text-zinc-600">
+                                Exploring secure distributed systems, blockchain
+                                technology, and
+                                AI-powered cybersecurity frameworks for
+                                next-generation digital platforms.
+                            </p>
+                            <div class="mt-4 flex items-center gap-3">
+                                <a href="#"
+                                    class="inline-flex items-center gap-2 text-sm px-3 py-1.5 rounded-lg border border-zinc-200 hover:bg-zinc-50">
+                                    <i class="fa-solid fa-microscope"></i> Learn
+                                    More
+                                </a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-brand-navy text-brand-white mt-20">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="text-lg font-semibold">CSE - University of
+                        Barishal</h5>
+                    <p class="mt-3 text-sm leading-relaxed">
+                        Empowering the next generation of innovators and leaders
+                        in Computer
+                        Science. Accredited by UGC. Modern Labs. International
+                        Collaborations.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="text-lg font-semibold">Important Links</h5>
+                    <ul class="mt-3 space-y-2">
+                        <li><a href="index.html"
+                                class="footer-link">Home</a></li>
+                        <li><a href="notice.html"
+                                class="footer-link">Notice</a></li>
+                        <li><a href="gallery.html"
+                                class="footer-link">Gallery</a></li>
+                        <li><a href="academics.html"
+                                class="footer-link">Academics</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-lg font-semibold">Location</h5>
+                    <ul class="mt-3 space-y-2 text-sm">
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-university mt-1"></i><span>5th
+                                Floor,
+                                Academic Building 01</span></li>
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-envelope mt-1"></i><span>cse@bu.ac.bd</span></li>
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-globe mt-1"></i><span>bu.ac.bd</span></li>
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-phone mt-1"></i><span>+880-1234-567890</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-lg font-semibold">Social Media</h5>
+                    <div class="mt-3 flex items-center gap-4">
+                        <a class="social-icon" href="#" aria-label="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="social-icon" href="#" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a class="social-icon" href="#" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a class="social-icon" href="#" aria-label="YouTube"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-brand-blue/30 text-center py-6 text-sm">
+                <p>&copy; 2025 Department of Computer Science &amp; Engineering,
+                    University of Barishal. All rights reserved.</p>
+                <div class="mt-2 flex justify-center gap-4">
+                    <a href="#" class="hover:text-brand-yellow">Privacy
+                        Policy</a>
+                    <a href="#" class="hover:text-brand-yellow">Terms of
+                        Service</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Custom utilities -->
+        <style>
+      .nav-link { @apply px-3 py-2 rounded-lg text-sm font-medium text-brand-white hover:bg-brand-green transition; }
+      .nav-link-active { @apply px-3 py-2 rounded-lg text-sm font-semibold bg-brand-yellow text-brand-navy; }
+      .mobile-link { @apply block px-3 py-2 rounded-lg text-sm font-medium text-brand-white/90 hover:bg-white/10 transition; }
+      .footer-link { @apply text-brand-white/80 hover:text-brand-yellow transition; }
+      .social-icon { @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-white/10 hover:bg-brand-green transition; }
+    </style>
+
+        <!-- Toggle script -->
+        <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const iconOpen = document.getElementById('iconOpen');
+      const iconClose = document.getElementById('iconClose');
+
+      function toggleMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+        iconOpen.classList.toggle('hidden');
+        iconClose.classList.toggle('hidden');
+      }
+
+      menuBtn?.addEventListener('click', toggleMenu);
+
+      // Close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+          toggleMenu();
+        }
+      });
+
+      // Close when clicking a link (optional)
+      mobileMenu?.querySelectorAll('a').forEach((a) => {
+        a.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) toggleMenu();
+        });
+      });
+    </script>
+    </body>
+</html>

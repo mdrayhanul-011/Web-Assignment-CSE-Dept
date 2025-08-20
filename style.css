@@ -1,0 +1,91 @@
+:root {
+  --bg: #ffffff;
+  --highlight: #fbd500;
+  --head: #0d2054;
+  --nav: #020243;
+  --hover: #10b24e;
+}
+
+/* Header */
+.cse-header {
+  background: var(--head);
+  color: white;
+}
+
+/* Hover effect for header btn */
+.cse-btn-hover:hover {
+  background-color: var(--bg);
+  color: var(--hover);
+  border-color: var(--hover);
+  transition: 0.3s;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  color: #111;
+}
+
+.hero h1 span {
+  color: var(--highlight);
+}
+
+/* Footer */
+.cse-footer {
+  background: var(--nav);
+}
+
+/* Social Media Icons */
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-links i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: black;
+  color: white;
+  transition: all 0.3s ease;
+  font-size: 20px;
+}
+
+.social-links i:hover {
+  box-shadow: 0 0 12px #a1a0a0;
+}
+
+.social-links .fa-facebook:hover {
+  background: white;
+  color: #0866ff;
+}
+
+.social-links .fa-github:hover {
+  background: white;
+  color: black;
+}
+
+.social-links .fa-linkedin:hover {
+  background: white;
+  color: #0a66c2;
+}
+
+.social-links .fa-youtube:hover {
+  background: white;
+  color: red;
+}
+
+/* ===== RESPONSIVENESS ===== */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  .cse-header .text-center {
+    font-size: 14px;
+  }
+}

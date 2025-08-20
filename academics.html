@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CSE BU — Tailwind</title>
+
+        <!-- Google Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+            rel="stylesheet" />
+
+        <!-- Tailwind CSS (CDN) -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "ui-sans-serif", "system-ui"],
+            },
+            colors: {
+              brand: {
+                green: "#10b24e",
+                navy: "#020243",
+                blue: "#0d2054",
+                yellow: "#fbd500",
+                white: "#ffffff"
+              },
+            },
+            boxShadow: {
+              soft: "0 10px 25px -10px rgba(0,0,0,0.15)",
+            },
+          },
+        },
+        darkMode: 'class',
+      };
+    </script>
+
+        <!-- Font Awesome -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <!-- Header -->
+        <header
+            class="border-b border-brand-blue/20 bg-brand-navy  text-brand-white">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4">
+                <div class="flex gap-6 items-center">
+                    <!-- Logo -->
+                    <a href="#" class="flex items-center gap-3">
+                        <img src="img/ulogo.png" alt="University Logo"
+                            class="w-14 h-14 rounded-full shadow-soft" />
+                    </a>
+                    <!-- Title -->
+                    <div class>
+                        <h1 class="text-lg sm:text-xl font-semibold">University
+                            of
+                            Barishal</h1>
+                        <h2 class="text-sm sm:text-base">Dept. of Computer
+                            Science &amp;
+                            Engineering</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <!-- Header Actions -->
+                    <div class="flex justify-end items-center py-1 gap-3">
+                        <a href="#contact"
+                            class="px-4 py-2 text-sm border border-brand-white rounded-xl hover:bg-brand-green hover:text-brand-white transition">Contact
+                            Us</a>
+                        <a href="#login"
+                            class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-yellow text-brand-navy hover:bg-yellow-400 transition shadow-soft">Login</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+        <!-- Navbar (sticky) -->
+        <div class=" sticky top-0 z-40 text-white bg-brand-blue">
+            <div class="max-w-7xl mx-auto px-4 py-2 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between py-3">
+                    <a class="text-lg font-bold tracking-wide text-brand-yellow"
+                        href="#">CSE BU</a>
+
+                    <!-- Mobile menu button -->
+                    <button
+                        id="menuBtn"
+                        class="lg:hidden inline-flex items-center gap-2 px-3 py-2 rounded-lg text-brand-white/90 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-brand-yellow"
+                        aria-controls="mobileMenu"
+                        aria-expanded="false"
+                        aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars" id="iconOpen"></i>
+                        <i class="fa-solid fa-xmark hidden" id="iconClose"></i>
+                    </button>
+
+                    <!-- Desktop Menu -->
+                    <ul class="hidden lg:flex items-center gap-4">
+                        <li><a
+                                class="nav-link-active  hover:text-green-500 "
+                                href="index.html">Home</a></li>
+                        <li><a class="nav-link hover:text-green-500"
+                                href="about.html">About Us</a></li>
+                        <li><a class="nav-link hover:text-green-500"
+                                href="faculty.html">Faculty</a></li>
+                        <li><a class="nav-link hover:text-green-500"
+                                href="notice.html">Notice</a></li>
+                        <li><a class="nav-link hover:text-green-500"
+                                href="events.html">Events</a></li>
+                        <li><a class="hover:text-green-500"
+                                href="publication.html">Publication</a></li>
+                        <li><a class="nav-link hover:text-green-500"
+                                href="research.html">Research</a></li>
+                        <li><a
+                                class="nav-link hover:text-green-500  bg-brand-white text-brand-blue px-4 py-1 rounded-lg"
+                                href="academics.html">Academics</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mobile Menu (collapsible) -->
+            <div id="mobileMenu"
+                class="lg:hidden hidden border-t border-white/10 bg-brand-blue">
+                <ul
+                    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 grid gap-2">
+                    <li><a
+                            class="nav-link-active hover:text-green-500 "
+                            href="index.html">Home</a></li>
+                    <li><a class="nav-link hover:text-green-500"
+                            href="about.html">About Us</a></li>
+                    <li><a class="nav-link hover:text-green-500"
+                            href="faculty.html">Faculty</a></li>
+                    <li><a class="nav-link hover:text-green-500"
+                            href="notice.html">Notice</a></li>
+                    <li><a class="nav-link hover:text-green-500"
+                            href="events.html">Events</a></li>
+                    <li><a class="nav-link hover:text-green-500"
+                            href="publication.html">Publication</a></li>
+                    <li><a class="nav-link hover:text-green-500"
+                            href="research.html">Research</a></li>
+                    <li><a
+                            class="nav-link hover:text-green-500  bg-brand-white text-brand-blue px-4 py-1 rounded-lg"
+                            href="academics.html">Academics</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <main>
+
+            <!-- Hero -->
+            <section
+                class="relative bg-cover bg-center bg-no-repeat min-h-[50vh] flex items-center"
+                style="background-image: url('img/academics-hero.jpg');">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div
+                    class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+                    <h1
+                        class="text-3xl sm:text-5xl font-extrabold leading-tight">Academics</h1>
+                    <p class="mt-3 text-lg sm:text-xl text-zinc-200">
+                        Programs, courses, academic calendar, and class routines
+                        — everything you need in one place.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Courses -->
+            <section id="courses" class="py-16 bg-white text-brand-blue">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                    <!-- Header + Search -->
+                    <div
+                        class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
+                        <div>
+                            <h2
+                                class="text-2xl sm:text-3xl font-bold">Courses</h2>
+                            <p class="text-zinc-600">Browse core and elective
+                                courses with codes, credits, and syllabus.</p>
+                        </div>
+                        <form class="w-full md:max-w-md">
+                            <label for="course-search" class="sr-only">Search
+                                courses</label>
+                            <input id="course-search" type="search"
+                                placeholder="Search by name or code…"
+                                class="w-full px-4 py-3 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-brand-yellow" />
+                        </form>
+                    </div>
+
+                    <!-- Quick jump to semesters -->
+                    <div class="flex flex-wrap items-center gap-2 mb-8">
+                        <span class="text-sm text-zinc-500 mr-1">Jump to:</span>
+                        <a href="#sem-1"
+                            class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester
+                            1</a>
+                        <a href="#sem-3"
+                            class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester
+                            3</a>
+                        <a href="#sem-5"
+                            class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester
+                            5</a>
+                        <a href="#sem-6"
+                            class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester
+                            6</a>
+                    </div>
+
+                    <!-- Semester 1 -->
+                    <h3 id="sem-1"
+                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
+                        1</h3>
+                    <div
+                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+                        <table class="min-w-full divide-y divide-zinc-200">
+                            <thead class="bg-zinc-50">
+                                <tr>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
+                                        Name</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-zinc-100 bg-white">
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Introduction
+                                        to Programming</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        1101</td>
+                                    <td class="px-4 sm:px-6 py-4">3.0</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE1101.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Semester 3 -->
+                    <h3 id="sem-3"
+                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
+                        3</h3>
+                    <div
+                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+                        <table class="min-w-full divide-y divide-zinc-200">
+                            <thead class="bg-zinc-50">
+                                <tr>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
+                                        Name</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-zinc-100 bg-white">
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Data
+                                        Structures</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        2103</td>
+                                    <td class="px-4 sm:px-6 py-4">3.0</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE2103.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Data
+                                        Structures Lab</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        2104</td>
+                                    <td class="px-4 sm:px-6 py-4">1.5</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE2104.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Semester 5 -->
+                    <h3 id="sem-5"
+                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
+                        5</h3>
+                    <div
+                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+                        <table class="min-w-full divide-y divide-zinc-200">
+                            <thead class="bg-zinc-50">
+                                <tr>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
+                                        Name</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-zinc-100 bg-white">
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Database
+                                        Systems</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        3105</td>
+                                    <td class="px-4 sm:px-6 py-4">3.0</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE3105.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Database
+                                        Systems Lab</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        3106</td>
+                                    <td class="px-4 sm:px-6 py-4">1.5</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE3106.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Semester 6 -->
+                    <h3 id="sem-6"
+                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
+                        6</h3>
+                    <div
+                        class="overflow-x-auto rounded-2xl border border-zinc-200">
+                        <table class="min-w-full divide-y divide-zinc-200">
+                            <thead class="bg-zinc-50">
+                                <tr>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
+                                        Name</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
+                                    <th
+                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-zinc-100 bg-white">
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Operating
+                                        Systems</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        3201</td>
+                                    <td class="px-4 sm:px-6 py-4">3.0</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE3201.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Operating
+                                        Systems Lab</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        3202</td>
+                                    <td class="px-4 sm:px-6 py-4">1.5</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE3202.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Computer
+                                        Networks</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        3207</td>
+                                    <td class="px-4 sm:px-6 py-4">3.0</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE3207.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50">
+                                    <td class="px-4 sm:px-6 py-4">Software
+                                        Engineering</td>
+                                    <td
+                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
+                                        3303</td>
+                                    <td class="px-4 sm:px-6 py-4">3.0</td>
+                                    <td class="px-4 sm:px-6 py-4">
+                                        <a href="syllabus/CSE3303.pdf"
+                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
+                                            View Syllabus
+                                        </a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Academic Calendar -->
+            <section id="academic-calendar"
+                class="py-16 bg-zinc-50 text-brand-blue">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex items-center justify-between mb-8">
+                        <h2 class="text-2xl sm:text-3xl font-bold">Academic
+                            Calendar</h2>
+                        <a href="calendar.pdf"
+                            class="px-4 py-2 rounded-xl bg-brand-green text-white font-semibold hover:opacity-90 transition">
+                            Download PDF
+                        </a>
+                    </div>
+
+                    <!-- Timeline cards -->
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div
+                            class="p-6 rounded-2xl bg-white border border-zinc-200">
+                            <div class="text-sm text-zinc-500">Aug 25 – Sep 05,
+                                2025</div>
+                            <h3 class="mt-1 font-semibold">Course Registration
+                                (Fall)</h3>
+                            <p class="mt-2 text-zinc-600">Advising & online
+                                registration for all batches.</p>
+                        </div>
+                        <div
+                            class="p-6 rounded-2xl bg-white border border-zinc-200">
+                            <div class="text-sm text-zinc-500">Sep 08,
+                                2025</div>
+                            <h3 class="mt-1 font-semibold">Classes Begin</h3>
+                            <p class="mt-2 text-zinc-600">Regular classes
+                                commence for Fall semester.</p>
+                        </div>
+                        <div
+                            class="p-6 rounded-2xl bg-white border border-zinc-200">
+                            <div class="text-sm text-zinc-500">Oct 20 – Oct 30,
+                                2025</div>
+                            <h3 class="mt-1 font-semibold">Midterm
+                                Examinations</h3>
+                            <p class="mt-2 text-zinc-600">Midterm exam window
+                                for all theory courses.</p>
+                        </div>
+                        <div
+                            class="p-6 rounded-2xl bg-white border border-zinc-200">
+                            <div class="text-sm text-zinc-500">Dec 07 – Dec 20,
+                                2025</div>
+                            <h3 class="mt-1 font-semibold">Final
+                                Examinations</h3>
+                            <p class="mt-2 text-zinc-600">End-of-semester theory
+                                & lab examinations.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Grid of Routine Images (8 semesters) -->
+            <section class="py-8 bg-white">
+
+                <div class="px-8 text-3xl font-bold py-3">
+                    Routine
+                </div>
+                <div class="grid gap-6 px-8 sm:grid-cols-2 lg:grid-cols-3">
+
+                    <!-- Card -->
+                    <article
+                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
+                        <div class="relative overflow-hidden">
+                            <img src="img/calendar.jpg"
+                                alt="AI Workshop 2025"
+                                class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-110 hover:scale-110"
+                                loading="lazy" />
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-semibold">AI Workshop
+                                2025</h3>
+                            <p class="mt-1 text-sm text-zinc-600">Hands-on
+                                session on computer vision with guest
+                                speakers.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card -->
+                    <article
+                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
+                        <div class="relative overflow-hidden">
+                            <img src="img/contact.jpg"
+                                alt="Hackathon: Green Tech"
+                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
+                                loading="lazy" />
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-semibold">Hackathon:
+                                Green Tech</h3>
+                            <p class="mt-1 text-sm text-zinc-600">48-hour
+                                challenge focused on sustainability &
+                                IoT.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card -->
+                    <article
+                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
+                        <div class="relative overflow-hidden">
+                            <img src="img/club.jpg"
+                                alt="Research Showcase"
+                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
+                                loading="lazy" />
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-semibold">Research
+                                Showcase</h3>
+                            <p class="mt-1 text-sm text-zinc-600">Poster
+                                session featuring final-year capstone
+                                projects.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card -->
+                    <article
+                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
+                        <div class="relative overflow-hidden">
+                            <img src="img/gallery-4.jpg"
+                                alt="Orientation 2025"
+                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
+                                loading="lazy" />
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-semibold">Orientation
+                                2025</h3>
+                            <p class="mt-1 text-sm text-zinc-600">Welcoming
+                                the new batch with mentors and alumni.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card -->
+                    <article
+                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
+                        <div class="relative overflow-hidden">
+                            <img src="img/gallery-5.jpg"
+                                alt="Industry Connect"
+                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
+                                loading="lazy" />
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-semibold">Industry
+                                Connect</h3>
+                            <p class="mt-1 text-sm text-zinc-600">Tech talks
+                                and hiring drives with partner
+                                companies.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card -->
+                    <article
+                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
+                        <div class="relative overflow-hidden">
+                            <img src="img/gallery-6.jpg" alt="CSE Fest"
+                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
+                                loading="lazy" />
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-semibold">CSE Fest</h3>
+                            <p
+                                class="mt-1 text-sm text-zinc-600">Programming
+                                contests, gaming, and cultural events.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-brand-navy text-brand-white mt-20">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="text-lg font-semibold">CSE - University of
+                        Barishal</h5>
+                    <p class="mt-3 text-sm leading-relaxed">
+                        Empowering the next generation of innovators and leaders
+                        in Computer
+                        Science. Accredited by UGC. Modern Labs. International
+                        Collaborations.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="text-lg font-semibold">Important Links</h5>
+                    <ul class="mt-3 space-y-2">
+                        <li><a href="index.html"
+                                class="footer-link">Home</a></li>
+                        <li><a href="notice.html"
+                                class="footer-link">Notice</a></li>
+                        <li><a href="gallery.html"
+                                class="footer-link">Gallery</a></li>
+                        <li><a href="academics.html"
+                                class="footer-link">Academics</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-lg font-semibold">Location</h5>
+                    <ul class="mt-3 space-y-2 text-sm">
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-university mt-1"></i><span>5th
+                                Floor,
+                                Academic Building 01</span></li>
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-envelope mt-1"></i><span>cse@bu.ac.bd</span></li>
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-globe mt-1"></i><span>bu.ac.bd</span></li>
+                        <li class="flex items-start gap-3"><i
+                                class="fa-solid fa-phone mt-1"></i><span>+880-1234-567890</span></li>
+                    </ul>
+                </div>
+
+                <div class="pl-0 md:pl-20">
+                    <h5 class="text-lg  font-semibold">Social Media</h5>
+                    <div class="mt-3 flex items-center gap-4">
+                        <a class="social-icon" href="#" aria-label="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="social-icon" href="#" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a class="social-icon" href="#" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a class="social-icon" href="#" aria-label="YouTube"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-brand-blue/30 text-center py-6 text-sm">
+                <p>&copy; 2025 Department of Computer Science &amp; Engineering,
+                    University of Barishal. All rights reserved.</p>
+                <div class="mt-2 flex justify-center gap-4">
+                    <a href="#" class="hover:text-brand-yellow">Privacy
+                        Policy</a>
+                    <a href="#" class="hover:text-brand-yellow">Terms of
+                        Service</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Custom utilities -->
+        <style>
+      .nav-link { @apply px-3 py-2 rounded-lg text-sm font-medium text-brand-white hover:bg-brand-green transition; }
+      .nav-link-active { @apply px-3 py-2 rounded-lg text-sm font-semibold bg-brand-yellow text-brand-navy; }
+      .mobile-link { @apply block px-3 py-2 rounded-lg text-sm font-medium text-brand-white/90 hover:bg-white/10 transition; }
+      .footer-link { @apply text-brand-white/80 hover:text-brand-yellow transition; }
+      .social-icon { @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-white/10 hover:bg-brand-green transition; }
+    </style>
+
+        <!-- Toggle script -->
+        <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const iconOpen = document.getElementById('iconOpen');
+      const iconClose = document.getElementById('iconClose');
+
+      function toggleMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+        iconOpen.classList.toggle('hidden');
+        iconClose.classList.toggle('hidden');
+      }
+
+      menuBtn?.addEventListener('click', toggleMenu);
+
+      // Close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+          toggleMenu();
+        }
+      });
+
+      // Close when clicking a link (optional)
+      mobileMenu?.querySelectorAll('a').forEach((a) => {
+        a.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) toggleMenu();
+        });
+      });
+    </script>
+    </body>
+</html>
