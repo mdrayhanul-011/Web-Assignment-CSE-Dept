@@ -3,12 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CSE BU — Tailwind</title>
+    <title>CSE-Dept BU </title>
 
     <!-- Google Fonts -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-      rel="stylesheet" />
+      rel="stylesheet"
+    />
 
     <!-- Tailwind CSS (CDN) -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -25,7 +26,7 @@
                 navy: "#020243",
                 blue: "#0d2054",
                 yellow: "#fbd500",
-                white: "#ffffff"
+                white: "#ffffff",
               },
             },
             boxShadow: {
@@ -33,7 +34,7 @@
             },
           },
         },
-        darkMode: 'class',
+        darkMode: "class",
       };
     </script>
 
@@ -42,49 +43,62 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
       crossorigin="anonymous"
-      referrerpolicy="no-referrer" />
+      referrerpolicy="no-referrer"
+    />
   </head>
+
   <body class="font-sans bg-brand-white text-brand-blue">
     <!-- Header -->
     <header
-      class="border-b border-brand-blue/20 bg-brand-navy  text-brand-white">
+      class="border-b border-brand-blue/20 bg-brand-navy text-brand-white"
+    >
       <div
-        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4">
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4"
+      >
         <div class="flex gap-6 items-center">
           <!-- Logo -->
           <a href="#" class="flex items-center gap-3">
-            <img src="img/ulogo.png" alt="University Logo"
-              class="w-14 h-14 rounded-full shadow-soft" />
+            <img
+              src="img/ulogo.png"
+              alt="University Logo"
+              class="w-14 h-14 rounded-full shadow-soft"
+            />
           </a>
           <!-- Title -->
           <div class>
-            <h1 class="text-lg sm:text-xl font-semibold">University of
-              Barishal</h1>
-            <h2 class="text-sm sm:text-base">Dept. of Computer Science &amp;
-              Engineering</h2>
+            <h1 class="text-lg sm:text-xl font-semibold">
+              University of Barishal
+            </h1>
+            <h2 class="text-sm sm:text-base">
+              Dept. of Computer Science &amp; Engineering
+            </h2>
           </div>
         </div>
 
         <div>
           <!-- Header Actions -->
           <div class="flex justify-end items-center py-1 gap-3">
-            <a href="contact.html"
-              class="px-4 py-2 text-sm border border-brand-white rounded-xl hover:bg-brand-white hover:text-brand-green transition">Contact
-              Us</a>
-            <a href="#login"
-              class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-yellow text-brand-navy hover:bg-yellow-400 transition shadow-soft">Login</a>
+            <a
+              href="contact.html"
+              class="px-4 py-2 text-sm border border-brand-white rounded-xl hover:bg-brand-white hover:text-brand-green transition"
+              >Contact Us</a
+            >
+            <a
+              href="#login"
+              class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-yellow text-brand-navy hover:bg-yellow-400 transition shadow-soft"
+              >Login</a
+            >
           </div>
         </div>
-
       </div>
-
     </header>
     <!-- Navbar (sticky) -->
-    <div class=" sticky top-0 z-40 text-white bg-brand-blue">
+    <div class="sticky top-0 z-40 text-white bg-brand-blue">
       <div class="max-w-7xl mx-auto px-4 py-2 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between py-3">
-          <a class="text-lg font-bold tracking-wide text-brand-yellow"
-            href="#">CSE BU</a>
+          <a class="text-lg font-bold tracking-wide text-brand-yellow" href="#"
+            >CSE BU</a
+          >
 
           <!-- Mobile menu button -->
           <button
@@ -92,65 +106,118 @@
             class="lg:hidden inline-flex items-center gap-2 px-3 py-2 rounded-lg text-brand-white/90 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-brand-yellow"
             aria-controls="mobileMenu"
             aria-expanded="false"
-            aria-label="Toggle menu">
+            aria-label="Toggle menu"
+          >
             <i class="fa-solid fa-bars" id="iconOpen"></i>
             <i class="fa-solid fa-xmark hidden" id="iconClose"></i>
           </button>
 
           <!-- Desktop Menu -->
           <ul class="hidden lg:flex items-center gap-2">
-            <li><a
+            <li>
+              <a
                 class="nav-link-active bg-brand-white text-brand-blue px-4 py-1 hover:text-green-500 rounded-lg"
-                href="index.html">Home</a></li>
-            <li><a class="nav-link hover:text-green-500"
-                href="about.html">About Us</a></li>
-            <li><a class="nav-link hover:text-green-500"
-                href="faculty.html">Faculty</a></li>
-            <li><a class="nav-link hover:text-green-500"
-                href="notice.html">Notice</a></li>
-            <li><a class="nav-link hover:text-green-500"
-                href="events.html">Events</a></li>
-            <li><a class="hover:text-green-500"
-                href="publication.html">Publication</a></li>
-            <li><a class="nav-link hover:text-green-500"
-                href="research.html">Research</a></li>
-            <li><a class="nav-link hover:text-green-500"
-                href="academics.html">Academics</a></li>
+                href="index.html"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="about.html"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="faculty.html"
+                >Faculty</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="notice.html"
+                >Notice</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="events.html"
+                >Events</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-green-500" href="publication.html"
+                >Publication</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="research.html"
+                >Research</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="academics.html"
+                >Academics</a
+              >
+            </li>
           </ul>
         </div>
       </div>
 
       <!-- Mobile Menu (collapsible) -->
-      <div id="mobileMenu"
-        class="lg:hidden hidden border-t border-white/10 bg-brand-blue">
+      <div
+        id="mobileMenu"
+        class="lg:hidden hidden border-t border-white/10 bg-brand-blue"
+      >
         <ul class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 grid gap-2">
-          <li><a
+          <li>
+            <a
               class="nav-link-active bg-brand-white text-brand-blue px-4 py-1 hover:text-green-500 rounded-lg"
-              href="index.html">Home</a></li>
-          <li><a class="nav-link hover:text-green-500"
-              href="about.html">About Us</a></li>
-          <li><a class="nav-link hover:text-green-500"
-              href="faculty.html">Faculty</a></li>
-          <li><a class="nav-link hover:text-green-500"
-              href="notice.html">Notice</a></li>
-          <li><a class="nav-link hover:text-green-500"
-              href="events.html">Events</a></li>
-          <li><a class="nav-link hover:text-green-500"
-              href="publication.html">Publication</a></li>
-          <li><a class="nav-link hover:text-green-500"
-              href="research.html">Research</a></li>
-          <li><a class="nav-link hover:text-green-500"
-              href="academics.html">Academics</a></li>
+              href="index.html"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="about.html"
+              >About Us</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="faculty.html"
+              >Faculty</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="notice.html"
+              >Notice</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="events.html"
+              >Events</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="publication.html"
+              >Publication</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="research.html"
+              >Research</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="academics.html"
+              >Academics</a
+            >
+          </li>
         </ul>
       </div>
     </div>
 
     <main class="relative">
-
       <!-- Hero Section -->
       <section
         class="relative bg-cover bg-center bg-no-repeat h-[80vh] flex items-center justify-center"
-        style="background-image: url('img/tsc.jpg');">
+        style="background-image: url('img/tsc.jpg')"
+      >
         <!-- Overlay -->
         <div class="absolute inset-0 bg-black/50"></div>
 
@@ -164,12 +231,16 @@
             research, and excellence.
           </p>
           <div class="flex flex-wrap gap-4 justify-center">
-            <a href="about.html"
-              class="px-6 py-3 rounded-xl bg-brand-yellow text-brand-navy font-semibold shadow-soft hover:bg-yellow-400 transition">
+            <a
+              href="about.html"
+              class="px-6 py-3 rounded-xl bg-brand-yellow text-brand-navy font-semibold shadow-soft hover:bg-yellow-400 transition"
+            >
               Learn More
             </a>
-            <a href="contact.html"
-              class="px-6 py-3 rounded-xl border border-white text-white hover:bg-white hover:text-brand-blue transition">
+            <a
+              href="contact.html"
+              class="px-6 py-3 rounded-xl border border-white text-white hover:bg-white hover:text-brand-blue transition"
+            >
               Contact Us
             </a>
           </div>
@@ -178,69 +249,78 @@
 
       <section id="chairman-message" class="py-20 bg-zinc-50">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-
           <!-- Image -->
           <div class="mb-6">
-            <img src="img/chairman.jpg"
+            <img
+              src="img/chairman.jpg"
               alt="Chairman"
-              class="w-32 h-32 sm:w-40 sm:h-40 rounded-full mx-auto shadow-lg ring-4 ring-brand-yellow hover:ring-brand-green transition duration-500" />
+              class="w-32 h-32 sm:w-40 sm:h-40 rounded-full mx-auto shadow-lg ring-4 ring-slate-400 hover:ring-emerald-500 transition duration-500"
+            />
           </div>
           <!-- Signature -->
           <div class="mt-6 text-sm text-zinc-500">
-            <p class="font-semibold text-brand-green">Dr.Rahat Hossain Faisal</p>
+            <p class="font-semibold text-brand-green">
+              Dr.Rahat Hossain Faisal
+            </p>
             <p class="font-semibold text-brand-zinc-500">Associate Professor</p>
             <p>Chairman, Dept. of CSE</p>
           </div>
 
           <!-- Message -->
           <p
-            class="text-zinc-600 leading-relaxed hover:text-zinc-800 pt-4 transition duration-300">
-            It is my privilege to welcome you to the Department of
-            Computer Science &
-            Engineering at the University of Barishal. We are
-            committed to cultivating
-            an environment of innovation, research, and
-            collaboration. Our goal is not
-            only to provide academic excellence, but also to foster
-            values of integrity,
-            inclusivity, and leadership in every student. Together,
-            we aim to create
-            future professionals who will contribute to the
-            advancement of technology
-            and society.
+            class="text-zinc-600 leading-relaxed hover:text-zinc-800 pt-4 transition duration-300"
+          >
+            It is my privilege to welcome you to the Department of Computer
+            Science & Engineering at the University of Barishal. We are
+            committed to cultivating an environment of innovation, research, and
+            collaboration. Our goal is not only to provide academic excellence,
+            but also to foster values of integrity, inclusivity, and leadership
+            in every student. Together, we aim to create future professionals
+            who will contribute to the advancement of technology and society.
           </p>
-
         </div>
       </section>
 
       <!-- Highlights / Features Section -->
       <section class="py-16 bg-brand-navy text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 class="text-2xl sm:text-3xl font-bold mb-12">Why Choose CSE at
-            BU?</h2>
+          <h2 class="text-2xl sm:text-3xl font-bold mb-12">
+            Why Choose CSE at BU?
+          </h2>
           <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             <div
-              class="p-6 bg-brand-blue hover:scale-105 transition-all shadow-lg rounded-2xl ">
+              class="p-6 bg-brand-blue hover:scale-105 transition-all shadow-lg rounded-2xl"
+            >
               <i
-                class="fa-solid fa-chalkboard-user text-3xl mb-4 text-brand-yellow"></i>
+                class="fa-solid fa-chalkboard-user text-3xl mb-4 text-brand-yellow"
+              ></i>
               <h3 class="text-xl font-semibold mb-2">Expert Faculty</h3>
-              <p>Learn from experienced professors and researchers who are
-                leaders in their fields.</p>
+              <p>
+                Learn from experienced professors and researchers who are
+                leaders in their fields.
+              </p>
             </div>
             <div
-              class="p-6 bg-brand-blue hover:scale-105 transition-all shadow-lg rounded-2xl shadow-soft">
+              class="p-6 bg-brand-blue hover:scale-105 transition-all shadow-lg rounded-2xl shadow-soft"
+            >
               <i class="fa-solid fa-flask text-3xl mb-4 text-brand-yellow"></i>
               <h3 class="text-xl font-semibold mb-2">Research Focus</h3>
-              <p>Engage in innovative research and real-world projects that make
-                an impact.</p>
+              <p>
+                Engage in innovative research and real-world projects that make
+                an impact.
+              </p>
             </div>
             <div
-              class="p-6 bg-brand-blue hover:scale-105 transition-all shadow-lg rounded-2xl shadow-soft">
+              class="p-6 bg-brand-blue hover:scale-105 transition-all shadow-lg rounded-2xl shadow-soft"
+            >
               <i
-                class="fa-solid fa-people-group text-3xl mb-4 text-brand-yellow"></i>
+                class="fa-solid fa-people-group text-3xl mb-4 text-brand-yellow"
+              ></i>
               <h3 class="text-xl font-semibold mb-2">Vibrant Community</h3>
-              <p>Be part of a collaborative and inclusive environment that
-                fosters growth and creativity.</p>
+              <p>
+                Be part of a collaborative and inclusive environment that
+                fosters growth and creativity.
+              </p>
             </div>
           </div>
         </div>
@@ -251,58 +331,102 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex items-center justify-between mb-8">
             <h2 class="text-2xl sm:text-3xl font-bold">Latest Notices</h2>
-            <a href="notice.html"
-              class="text-brand-blue hover:text-brand-green font-medium">View
-              all →</a>
+            <a
+              href="notice.html"
+              class="text-brand-blue hover:text-brand-green font-medium"
+              >View all →</a
+            >
           </div>
 
           <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             <!-- Notice card -->
             <article
-              class="p-6 rounded-2xl border border-zinc-200 shadow-soft hover:shadow transition">
-              <span
-                class="inline-block text-xs font-semibold px-2 py-1 rounded bg-brand-yellow text-brand-navy mb-3">Exam</span>
-              <h3 class="text-lg font-semibold">Lab Final of Web Development</h3>
-              <p class="text-zinc-600 mt-2">Department-wide midterm exam routine
-                published for 1st–4th year.</p>
-              <div class="mt-4 text-sm text-zinc-500">Published: Aug 15,
-                2025</div>
-              <a href="#"
-                class="mt-4 inline-block text-brand-green font-medium">Read
-                notice</a>
+              class="group p-6 rounded-2xl border border-zinc-200 hover:shadow-lg transition"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="inline-flex items-center gap-2 text-xs font-semibold px-2 py-1 rounded bg-emerald-100 text-brand-navy"
+                >
+                  <i class="fa-solid fa-calendar-days"></i>
+                  Lab Final
+                </span>
+                <time class="text-xs text-zinc-500">Aug 21, 2025</time>
+              </div>
+              <h3
+                class="mt-4 text-lg font-semibold group-hover:text-brand-green transition"
+              >
+                Lab Final Exam of Web Engineering course
+              </h3>
+              <p class="mt-2 text-zinc-600">
+                The Lab Final Exam for the Web Development course will be held
+                on August 25, 2025.
+              </p>
+              <a
+                href="notice-details.html"
+                class="mt-4 inline-flex items-center gap-2 text-brand-blue hover:text-brand-green font-medium"
+              >
+                Read notice <i class="fa-solid fa-arrow-right text-sm"></i>
+              </a>
             </article>
-
             <article
-              class="p-6 rounded-2xl border border-zinc-200 shadow-soft hover:shadow transition">
-              <span
-                class="inline-block text-xs font-semibold px-2 py-1 rounded bg-emerald-100 text-emerald-800 mb-3">Scholarship</span>
-              <h3 class="text-lg font-semibold">Project Submission</h3>
-              <p class="text-zinc-600 mt-2">Apply by Sept 10 for UG/PG merit
-                scholarships. See eligibility details.</p>
-              <div class="mt-4 text-sm text-zinc-500">Published: Aug 10,
-                2025</div>
-              <a href="#"
-                class="mt-4 inline-block text-brand-green font-medium">Read
-                notice</a>
+              class="group p-6 rounded-2xl border border-zinc-200 hover:shadow-lg transition"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="inline-flex items-center gap-2 text-xs font-semibold px-2 py-1 rounded bg-pink-100 text-pink-800"
+                >
+                  <i class="fa-solid fa-people-group"></i>
+                  Session
+                </span>
+                <time class="text-xs text-zinc-500">Aug 18, 2025</time>
+              </div>
+              <h3
+                class="mt-4 text-lg font-semibold group-hover:text-brand-green transition"
+              >
+                Research Mentorship Program
+              </h3>
+              <p class="mt-2 text-zinc-600">
+                Join the Research Mentorship Program with Dr. Md. Manjur Ahmed
+                on August 22, 2025.
+              </p>
+              <a
+                href="notice-details.html"
+                class="mt-4 inline-flex items-center gap-2 text-brand-blue hover:text-brand-green font-medium"
+              >
+                Read notice <i class="fa-solid fa-arrow-right text-sm"></i>
+              </a>
             </article>
-
-            <article
-              class="p-6 rounded-2xl border border-zinc-200 shadow-soft hover:shadow transition">
-              <span
-                class="inline-block text-xs font-semibold px-2 py-1 rounded bg-indigo-100 text-indigo-800 mb-3">General</span>
-              <h3 class="text-lg font-semibold">Lab Access Hours Updated</h3>
-              <p class="text-zinc-600 mt-2">New access schedule for Networks &
-                AI Labs effective from Sept 1.</p>
-              <div class="mt-4 text-sm text-zinc-500">Published: Aug 05,
-                2025</div>
-              <a href="#"
-                class="mt-4 inline-block text-brand-green font-medium">Read
-                notice</a>
+                        <article
+              class="group p-6 rounded-2xl border border-zinc-200 hover:shadow-lg transition"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  class="inline-flex items-center gap-2 text-xs font-semibold px-2 py-1 rounded bg-brand-yellow text-brand-navy"
+                >
+                  <i class="fa-solid fa-code"></i>
+                  Assignment
+                </span>
+                <time class="text-xs text-zinc-500">Aug 15, 2025</time>
+              </div>
+              <h3
+                class="mt-4 text-lg font-semibold group-hover:text-brand-green transition"
+              >
+                Web Assignment Submission
+              </h3>
+              <p class="mt-2 text-zinc-600">
+                Create a responsive website for the CSE Department. Submit your
+                work by August 20, 2025, 11:59 PM.
+              </p>
+              <a
+                href="notice-details.html"
+                class="mt-4 inline-flex items-center gap-2 text-brand-blue hover:text-brand-green font-medium"
+              >
+                Read notice <i class="fa-solid fa-arrow-right text-sm"></i>
+              </a>
             </article>
           </div>
         </div>
       </section>
-
     </main>
 
     <!-- Footer -->
@@ -416,41 +540,55 @@
 
     <!-- Custom utilities -->
     <style>
-      .nav-link { @apply px-3 py-2 rounded-lg text-sm font-medium text-brand-white hover:bg-brand-green transition; }
-      .nav-link-active { @apply px-3 py-2 rounded-lg text-sm font-semibold bg-brand-yellow text-brand-navy; }
-      .mobile-link { @apply block px-3 py-2 rounded-lg text-sm font-medium text-brand-white/90 hover:bg-white/10 transition; }
-      .footer-link { @apply text-brand-white/80 hover:text-brand-yellow transition; }
-      .social-icon { @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-white/10 hover:bg-brand-green transition; }
+      .nav-link {
+        @apply px-3 py-2 rounded-lg text-sm font-medium text-brand-white hover:bg-brand-green transition;
+      }
+
+      .nav-link-active {
+        @apply px-3 py-2 rounded-lg text-sm font-semibold bg-brand-yellow text-brand-navy;
+      }
+
+      .mobile-link {
+        @apply block px-3 py-2 rounded-lg text-sm font-medium text-brand-white/90 hover:bg-white/10 transition;
+      }
+
+      .footer-link {
+        @apply text-brand-white/80 hover:text-brand-yellow transition;
+      }
+
+      .social-icon {
+        @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-white/10 hover:bg-brand-green transition;
+      }
     </style>
 
     <!-- Toggle script -->
     <script>
-      const menuBtn = document.getElementById('menuBtn');
-      const mobileMenu = document.getElementById('mobileMenu');
-      const iconOpen = document.getElementById('iconOpen');
-      const iconClose = document.getElementById('iconClose');
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const iconOpen = document.getElementById("iconOpen");
+      const iconClose = document.getElementById("iconClose");
 
       function toggleMenu() {
-        const isHidden = mobileMenu.classList.contains('hidden');
-        mobileMenu.classList.toggle('hidden');
-        menuBtn.setAttribute('aria-expanded', String(isHidden));
-        iconOpen.classList.toggle('hidden');
-        iconClose.classList.toggle('hidden');
+        const isHidden = mobileMenu.classList.contains("hidden");
+        mobileMenu.classList.toggle("hidden");
+        menuBtn.setAttribute("aria-expanded", String(isHidden));
+        iconOpen.classList.toggle("hidden");
+        iconClose.classList.toggle("hidden");
       }
 
-      menuBtn?.addEventListener('click', toggleMenu);
+      menuBtn?.addEventListener("click", toggleMenu);
 
       // Close on ESC
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !mobileMenu.classList.contains("hidden")) {
           toggleMenu();
         }
       });
 
       // Close when clicking a link (optional)
-      mobileMenu?.querySelectorAll('a').forEach((a) => {
-        a.addEventListener('click', () => {
-          if (!mobileMenu.classList.contains('hidden')) toggleMenu();
+      mobileMenu?.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          if (!mobileMenu.classList.contains("hidden")) toggleMenu();
         });
       });
     </script>

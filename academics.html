@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>CSE BU — Tailwind</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSE-Dept BU</title>
 
-        <!-- Google Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-            rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-        <!-- Tailwind CSS (CDN) -->
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
       tailwind.config = {
         theme: {
           extend: {
@@ -25,7 +26,7 @@
                 navy: "#020243",
                 blue: "#0d2054",
                 yellow: "#fbd500",
-                white: "#ffffff"
+                white: "#ffffff",
               },
             },
             boxShadow: {
@@ -33,663 +34,2739 @@
             },
           },
         },
-        darkMode: 'class',
+        darkMode: "class",
       };
     </script>
 
-        <!-- Font Awesome -->
-        <link
-            rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-            crossorigin="anonymous"
-            referrerpolicy="no-referrer" />
-    </head>
-    <body>
-        <!-- Header -->
-        <header
-            class="border-b border-brand-blue/20 bg-brand-navy  text-brand-white">
-            <div
-                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4">
-                <div class="flex gap-6 items-center">
-                    <!-- Logo -->
-                    <a href="#" class="flex items-center gap-3">
-                        <img src="img/ulogo.png" alt="University Logo"
-                            class="w-14 h-14 rounded-full shadow-soft" />
-                    </a>
-                    <!-- Title -->
-                    <div class>
-                        <h1 class="text-lg sm:text-xl font-semibold">University
-                            of
-                            Barishal</h1>
-                        <h2 class="text-sm sm:text-base">Dept. of Computer
-                            Science &amp;
-                            Engineering</h2>
-                    </div>
-                </div>
-
-                <div>
-                    <!-- Header Actions -->
-                    <div class="flex justify-end items-center py-1 gap-3">
-                        <a href="contact.html"
-              class="px-4 py-2 text-sm border border-brand-white rounded-xl hover:bg-brand-white hover:text-brand-green transition">Contact
-              Us</a>
-                        <a href="#login"
-                            class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-yellow text-brand-navy hover:bg-yellow-400 transition shadow-soft">Login</a>
-                    </div>
-                </div>
-
-            </div>
-
-        </header>
-        <!-- Navbar (sticky) -->
-        <div class=" sticky top-0 z-40 text-white bg-brand-blue">
-            <div class="max-w-7xl mx-auto px-4 py-2 sm:px-6 lg:px-8">
-                <div class="flex items-center justify-between py-3">
-                    <a class="text-lg font-bold tracking-wide text-brand-yellow"
-                        href="#">CSE BU</a>
-
-                    <!-- Mobile menu button -->
-                    <button
-                        id="menuBtn"
-                        class="lg:hidden inline-flex items-center gap-2 px-3 py-2 rounded-lg text-brand-white/90 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-brand-yellow"
-                        aria-controls="mobileMenu"
-                        aria-expanded="false"
-                        aria-label="Toggle menu">
-                        <i class="fa-solid fa-bars" id="iconOpen"></i>
-                        <i class="fa-solid fa-xmark hidden" id="iconClose"></i>
-                    </button>
-
-                    <!-- Desktop Menu -->
-                    <ul class="hidden lg:flex items-center gap-4">
-                        <li><a
-                                class="nav-link-active  hover:text-green-500 "
-                                href="index.html">Home</a></li>
-                        <li><a class="nav-link hover:text-green-500"
-                                href="about.html">About Us</a></li>
-                        <li><a class="nav-link hover:text-green-500"
-                                href="faculty.html">Faculty</a></li>
-                        <li><a class="nav-link hover:text-green-500"
-                                href="notice.html">Notice</a></li>
-                        <li><a class="nav-link hover:text-green-500"
-                                href="events.html">Events</a></li>
-                        <li><a class="hover:text-green-500"
-                                href="publication.html">Publication</a></li>
-                        <li><a class="nav-link hover:text-green-500"
-                                href="research.html">Research</a></li>
-                        <li><a
-                                class="nav-link hover:text-green-500  bg-brand-white text-brand-blue px-4 py-1 rounded-lg"
-                                href="academics.html">Academics</a></li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Mobile Menu (collapsible) -->
-            <div id="mobileMenu"
-                class="lg:hidden hidden border-t border-white/10 bg-brand-blue">
-                <ul
-                    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 grid gap-2">
-                    <li><a
-                            class="nav-link-active hover:text-green-500 "
-                            href="index.html">Home</a></li>
-                    <li><a class="nav-link hover:text-green-500"
-                            href="about.html">About Us</a></li>
-                    <li><a class="nav-link hover:text-green-500"
-                            href="faculty.html">Faculty</a></li>
-                    <li><a class="nav-link hover:text-green-500"
-                            href="notice.html">Notice</a></li>
-                    <li><a class="nav-link hover:text-green-500"
-                            href="events.html">Events</a></li>
-                    <li><a class="nav-link hover:text-green-500"
-                            href="publication.html">Publication</a></li>
-                    <li><a class="nav-link hover:text-green-500"
-                            href="research.html">Research</a></li>
-                    <li><a
-                            class="nav-link hover:text-green-500  bg-brand-white text-brand-blue px-4 py-1 rounded-lg"
-                            href="academics.html">Academics</a></li>
-                </ul>
-            </div>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header
+      class="border-b border-brand-blue/20 bg-brand-navy text-brand-white"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4"
+      >
+        <div class="flex gap-6 items-center">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-3">
+            <img
+              src="img/ulogo.png"
+              alt="University Logo"
+              class="w-14 h-14 rounded-full shadow-soft"
+            />
+          </a>
+          <!-- Title -->
+          <div class>
+            <h1 class="text-lg sm:text-xl font-semibold">
+              University of Barishal
+            </h1>
+            <h2 class="text-sm sm:text-base">
+              Dept. of Computer Science &amp; Engineering
+            </h2>
+          </div>
         </div>
 
-        <main>
+        <div>
+          <!-- Header Actions -->
+          <div class="flex justify-end items-center py-1 gap-3">
+            <a
+              href="contact.html"
+              class="px-4 py-2 text-sm border border-brand-white rounded-xl hover:bg-brand-white hover:text-brand-green transition"
+              >Contact Us</a
+            >
+            <a
+              href="#login"
+              class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-yellow text-brand-navy hover:bg-yellow-400 transition shadow-soft"
+              >Login</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Navbar (sticky) -->
+    <div class="sticky top-0 z-40 text-white bg-brand-blue">
+      <div class="max-w-7xl mx-auto px-4 py-2 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between py-3">
+          <a class="text-lg font-bold tracking-wide text-brand-yellow" href="#"
+            >CSE BU</a
+          >
 
-            <!-- Hero -->
-            <section
-                class="relative bg-cover bg-center bg-no-repeat min-h-[50vh] flex items-center"
-                style="background-image: url('img/faculty.jpg');">
-                <div class="absolute inset-0 bg-black/50"></div>
-                <div
-                    class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
-                    <h1
-                        class="text-3xl sm:text-5xl font-extrabold leading-tight">Academics</h1>
-                    <p class="mt-3 text-lg sm:text-xl text-zinc-200">
-                        Programs, courses, academic calendar, and class routines
-                        — everything you need in one place.
-                    </p>
-                </div>
-            </section>
+          <!-- Mobile menu button -->
+          <button
+            id="menuBtn"
+            class="lg:hidden inline-flex items-center gap-2 px-3 py-2 rounded-lg text-brand-white/90 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-brand-yellow"
+            aria-controls="mobileMenu"
+            aria-expanded="false"
+            aria-label="Toggle menu"
+          >
+            <i class="fa-solid fa-bars" id="iconOpen"></i>
+            <i class="fa-solid fa-xmark hidden" id="iconClose"></i>
+          </button>
 
-            <!-- Courses -->
-            <section id="courses" class="py-16 bg-white text-brand-blue">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Desktop Menu -->
+          <ul class="hidden lg:flex items-center gap-4">
+            <li>
+              <a class="nav-link-active hover:text-green-500" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="about.html"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="faculty.html"
+                >Faculty</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="notice.html"
+                >Notice</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="events.html"
+                >Events</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-green-500" href="publication.html"
+                >Publication</a
+              >
+            </li>
+            <li>
+              <a class="nav-link hover:text-green-500" href="research.html"
+                >Research</a
+              >
+            </li>
+            <li>
+              <a
+                class="nav-link hover:text-green-500 bg-brand-white text-brand-blue px-4 py-1 rounded-lg"
+                href="academics.html"
+                >Academics</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
 
-                    <!-- Header + Search -->
-                    <div
-                        class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
-                        <div>
-                            <h2
-                                class="text-2xl sm:text-3xl font-bold">Courses</h2>
-                            <p class="text-zinc-600">Browse core and elective
-                                courses with codes, credits, and syllabus.</p>
-                        </div>
-                        <form class="w-full md:max-w-md">
-                            <label for="course-search" class="sr-only">Search
-                                courses</label>
-                            <input id="course-search" type="search"
-                                placeholder="Search by name or code…"
-                                class="w-full px-4 py-3 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-brand-yellow" />
-                        </form>
-                    </div>
-                   <!-- Quick jump to semesters -->
-<div class="flex flex-wrap items-center gap-2 mb-8">
+      <!-- Mobile Menu (collapsible) -->
+      <div
+        id="mobileMenu"
+        class="lg:hidden hidden border-t border-white/10 bg-brand-blue"
+      >
+        <ul class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 grid gap-2">
+          <li>
+            <a class="nav-link-active hover:text-green-500" href="index.html"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="about.html"
+              >About Us</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="faculty.html"
+              >Faculty</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="notice.html"
+              >Notice</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="events.html"
+              >Events</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="publication.html"
+              >Publication</a
+            >
+          </li>
+          <li>
+            <a class="nav-link hover:text-green-500" href="research.html"
+              >Research</a
+            >
+          </li>
+          <li>
+            <a
+              class="nav-link hover:text-green-500 bg-brand-white text-brand-blue px-4 py-1 rounded-lg"
+              href="academics.html"
+              >Academics</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero -->
+      <section
+        class="relative bg-cover bg-center bg-no-repeat min-h-[50vh] flex items-center"
+        style="background-image: url('img/faculty.jpg')"
+      >
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div
+          class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white"
+        >
+          <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+            Academics
+          </h1>
+          <p class="mt-3 text-lg sm:text-xl text-zinc-200">
+            Programs, courses, academic calendar, and class routines —
+            everything you need in one place.
+          </p>
+        </div>
+      </section>
+
+
+
+
+
+      <!-- Courses -->
+      <section id="courses" class="py-14 bg-white text-brand-blue">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Header + Search -->
+          <div
+            class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4"
+          >
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-bold">Courses</h2>
+              <p class="text-zinc-600">
+                Browse core and elective courses with codes, credits, and
+                syllabus.
+              </p>
+            </div>
+            <form class="w-full md:max-w-md">
+              <label for="course-search" class="sr-only">Search courses</label>
+              <input
+                id="course-search"
+                type="search"
+                placeholder="Search by name or code…"
+                class="w-full px-4 py-3 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-brand-yellow"
+              />
+            </form>
+          </div>
+          <!-- Quick jump to semesters -->
+          <div class="flex flex-wrap items-center gap-2 mb-8">
             <span class="text-sm text-zinc-500 mr-1">Jump to:</span>
-            <a href="#sem-1"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 1</a>
-            <a href="#sem-2"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 2</a>
-            <a href="#sem-3"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 3</a>
-            <a href="#sem-4"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 4</a>
-            <a href="#sem-5"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 5</a>
-            <a href="#sem-6"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 6</a>
-            <a href="#sem-7"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 7</a>
-            <a href="#sem-8"
-                class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200">Semester 8</a>
+            <a
+              href="#sem-1"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 1</a
+            >
+            <a
+              href="#sem-2"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 2</a
+            >
+            <a
+              href="#sem-3"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 3</a
+            >
+            <a
+              href="#sem-4"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 4</a
+            >
+            <a
+              href="#sem-5"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 5</a
+            >
+            <a
+              href="#sem-6"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 6</a
+            >
+            <a
+              href="#sem-7"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 7</a
+            >
+            <a
+              href="#sem-8"
+              class="px-3 py-1.5 rounded-full text-sm bg-zinc-100 hover:bg-zinc-200"
+              >Semester 8</a
+            >
+          </div>
+
+          <!-- Semester 1 -->
+          <h3 id="sem-1" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 1
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Introduction to Computer Systems
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1101
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1101.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Computer Systems and Computing Lab
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1102
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1102.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Programming Fundamentals</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1103
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1103.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Programming Fundamentals Lab
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1104
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1104.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Physics</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    PHY-1105
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/PHY-1105.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Physics Lab</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    PHY-1106
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/PHY-1106.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Chemistry</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CHEM-1107
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CHEM-1107.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Chemistry Lab</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CHEM-1108
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CHEM-1108.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Differential Calculus and Co-ordinate Geometry
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    MATH-1109
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/MATH-1109.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    English Communication Skills Lab
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    ENG-1110
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/ENG-1110.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Semester 2 -->
+          <h3 id="sem-2" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 2
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Data Structures</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1201
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1201.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Data Structures Lab.</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1202
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1202.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Discrete Mathematics</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1203
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1203.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Discrete Mathematics Lab.</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-1204
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-1204.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Introduction to Electrical Engineering
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    EEE-1205
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/EEE-1205.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Introduction to Electrical Engineering Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    EEE-1206
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/EEE-1206.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Basic Mechanical Engineering
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    EEE-1207
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/EEE-1207.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Engineering Drawing</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    EEE-1208
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/EEE-1208.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Integral Calculus, Partial Differential Equations, and
+                    Series
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    MATH-1209
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/MATH-1209.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Statistics and Probability</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    STAT-1211
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/STAT-1211.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Semester 3 -->
+          <h3 id="sem-3" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 3
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Database Management System</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2101
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2101.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Database Management System Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2102
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2102.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Digital Logic Design</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2103
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2103.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Digital Logic Design Lab.</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2104
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2104.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Electronic Devices and Circuits
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    EEE-2105
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/EEE-2105.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Electronic Devices and Circuits Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    EEE-2106
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/EEE-2106.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Object Oriented Programming</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2107
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2107.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Object Oriented Programming Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2108
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2108.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Complex Variable and Matrices
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    MATH-2109
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/MATH-2109.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Semester 4 -->
+          <h3 id="sem-4" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 4
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Design and Analysis of Algorithms
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2201
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2201.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Design and Analysis of Algorithms Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2202
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2202.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Computer Architecture and Organization
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2203
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2203.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Data Communication</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2205
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2205.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Operating System</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2207
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2207.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Operating System Lab.</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2208
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2208.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Web Engineering Lab.</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-2210
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-2210.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Vectors, Fourier Analysis, and Laplace Transforms
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    MATH-2211
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/MATH-2211.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Semester 5 -->
+          <!-- Semester 5 -->
+          <h3 id="sem-5" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 5
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Microprocessors and Microcontrollers
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3101
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3101.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Assembly Language, Microprocessors and Microcontrollers Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3102
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3102.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Software Engineering and Information System Design
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3103
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3103.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Software Engineering and Information System Design Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3104
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3104.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Computer Networks</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3105
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3105.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Computer Networks Lab.</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3106
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3106.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Numerical Methods</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3107
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3107.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Financial and Managerial Accounting
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    HUM-3109
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">2.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/HUM-3109.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Economics</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    HUM-3209
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">2.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/HUM-3209.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Technical Writing and Presentation
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3114
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3114.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                    >
+                      View Syllabus
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Semester 6 -->
+          <h3 id="sem-6" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 6
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Mathematical Analysis for Computer Science
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3201
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3201.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Theory of Computation</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3203
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3203.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Artificial Intelligence</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3205
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3205.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Artificial Intelligence Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3206
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3206.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Peripherals and Interfacing</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3207
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3207.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Peripherals and Interfacing Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3208
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3208.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Simulation and Modeling</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3209
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3209.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Simulation and Modeling Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3210
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3210.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Mobile Application Development Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-3212
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-3212.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Semester 7 -->
+          <h3 id="sem-7" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 7
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Compiler Design and Construction
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4103
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4103.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Compiler Design and Construction Lab.
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4104
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4104.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">System Programming</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4105
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">2.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4105.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">System Programming Lab</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4106
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4106.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Computer Graphics</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4109
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4109.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Computer Graphics Lab</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4110
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4110.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Professional Ethics and Industrial Management
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    HUM-3211
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">2.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/HUM-3211.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Robotics and Automation</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4101
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4101.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Robotics and Automation Lab</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4102
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4102.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Information Retrieval and Search Engine Optimization
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4107
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">2.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4107.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Information Retrieval and Search Engine Optimization Lab
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4018
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">0.75</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4018.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Semester 8 -->
+          <h3 id="sem-8" class="text-xl sm:text-2xl font-semibold mb-3">
+            Semester 8
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
+            <table class="min-w-full">
+              <thead class="bg-zinc-200">
+                <tr>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Course Name
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Code
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Credit
+                  </th>
+                  <th
+                    class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600"
+                  >
+                    Syllabus
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white">
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Digital Image Processing</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4201
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4201.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Project and Thesis</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4202
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">6.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4202.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Mobile Computing</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4225
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4225.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Mobile Computing Lab</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4226
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4226.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">
+                    Machine Learning and Data Mining
+                  </td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4213
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">3.00</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4213.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-zinc-100 border-b border-zinc-200">
+                  <td class="px-4 sm:px-6 py-2">Machine Learning Lab.</td>
+                  <td class="px-4 sm:px-6 py-2 font-medium text-zinc-700">
+                    CSE-4214
+                  </td>
+                  <td class="px-4 sm:px-6 py-2">1.50</td>
+                  <td class="px-4 sm:px-6 py-2">
+                    <a
+                      href="syllabus/CSE-4214.pdf"
+                      class="inline-flex items-center gap-2 px-2 py-1 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition"
+                      >View Syllabus</a
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+
+
+
+
+
+<!-- Academic Calendar -->
+<section id="academic-calendar" class="py-14 bg-zinc-200 text-brand-blue">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold">Academic Calendar</h2>
+      <a
+        href="calendar.pdf"
+        class="px-4 py-2 rounded-xl bg-brand-green text-white font-semibold hover:opacity-90 transition"
+      >
+        Download PDF
+      </a>
+    </div>
+
+    <!-- Timeline cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Sep 16 - Sep 24, 2025</div>
+  <h3 class="mt-1 font-semibold">Midterm Examination</h3>
+  <p class="mt-2 text-zinc-600">
+    Mid-term exam window for all theory courses.
+  </p>
+</div>
+
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Sep 25 - Oct 04, 2025</div>
+  <h3 class="mt-1 font-semibold">Durga Puja Vacation</h3>
+  <p class="mt-2 text-zinc-600">
+    Vacation for all students and faculty.
+  </p>
+</div>
+
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Oct 05, 2025</div>
+  <h3 class="mt-1 font-semibold">Started Lab Classes</h3>
+  <p class="mt-2 text-zinc-600">
+    Lab classes for all courses begin after the Durga Puja break.
+  </p>
+</div>
+
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Oct 16 - Oct 23, 2025</div>
+  <h3 class="mt-1 font-semibold">Lab Final Examination</h3>
+  <p class="mt-2 text-zinc-600">
+    Final exams for all lab courses.
+  </p>
+</div>
+
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Oct 24 - Oct 29, 2025</div>
+  <h3 class="mt-1 font-semibold">Form Fillup</h3>
+  <p class="mt-2 text-zinc-600">
+    Students fill up forms for the upcoming semester final exams.
+  </p>
+</div>
+
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Oct 30 - Nov 05, 2025</div>
+  <h3 class="mt-1 font-semibold">Preparation Leave</h3>
+  <p class="mt-2 text-zinc-600">
+    One week leave for students to prepare for final exams.
+  </p>
+</div>
+
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Nov 06 - Nov 27, 2025</div>
+  <h3 class="mt-1 font-semibold">Semester Final Examination</h3>
+  <p class="mt-2 text-zinc-600">
+    Final exams for all theory courses.
+  </p>
+</div>
+
+<div class="p-6 rounded-2xl bg-white border border-zinc-300 hover:shadow-lg transition">
+  <div class="text-sm text-zinc-500">Nov 28 - Dec 06, 2025</div>
+  <h3 class="mt-1 font-semibold">Vacation</h3>
+  <p class="mt-2 text-zinc-600">
+    Winter vacation for all students and faculty.
+  </p>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Class Routine -->
+<section id="class-routine" class="py-14 bg-white text-brand-blue">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Title -->
+    <div class="text-2xl sm:text-3xl font-bold mb-8 ">Combined Class Routine (Fall-2025) </div>
+
+<section id="routine" class="py-3 bg-white text-brand-blue">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Title -->
+    <div class="text-xl sm:text-2xl font-semibold mb-6">Sunday</div>
+    <!-- Grid of 6 Cards -->
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+
+
+      <!-- Card Example: 2024-25 (12th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        
+        <!-- Session Header -->
+        <div class="font-semibold text-lg mb-4">2024-25 (12th Batch)</div>
+        
+        <!-- Class Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">PHY-1105</span> | Room: 6613</div>
+        </div>
+        
+        <!-- Class Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Mahbub E Noor
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1101</span> | Room: 6613</div>
+        </div>
+        
+        <!-- Class Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1103</span> | Room: 6613</div>
+        </div>
+        
+        <!-- Class Slot 4 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Chem-1107</span> | Room: 6613</div>
+        </div>
+        
+      </div>
+
+      <!-- Card Example: 2023-24 (11th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2023-24 (11th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">STAT-1211</span> | Room: Programming Lab</div>
+        </div>
+        
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">EEE-1205</span> | Room: Programming Lab</div>
+        </div>
+        
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Math-1209</span> | Room: Programming Lab</div>
+        </div>
+      </div>
+
+      <!-- Card Example: 2022-23 (10th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2022-23 (10th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Samsuddoha
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2210</span> | Room: Networking Lab</div>
+        </div>
+        
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Mahbub E Noor
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2205</span> | Room: Networking Lab</div>
+        </div>
+      </div>
+      
+      <!-- Card Example: 2021-22 (9th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        
+        <!-- Session Header -->
+        <div class="font-semibold text-lg mb-4">2021-22 (9th Batch)</div>
+        
+        <!-- Class Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3101</span> | Room: Networking Lab</div>
+        </div>
+        
+        <!-- Class Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Hum-3109</span> | Room: IoT Lab</div>
+        </div>
+        
+        <!-- Class Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Manjur Ahmed
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3107</span> | Room: IoT Lab</div>
+        </div>
+        
+        <!-- Class Slot 4 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 05:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Samsuddoha
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3104</span> | Room: Programming Lab</div>
+        </div>
+        
+      </div>
+       <!-- Card Example: 2020-21 (8th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2020-21 (8th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Tania Islam
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3205</span> | Room: Mobile Computing Lab</div>
+        </div>
+        
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Tania Islam
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3207</span> | Room: IoT Lab</div>
+        </div>
+      </div>
+    
+  </div>
+    </div>
+</section>
+
+<section id="routine" class="py-6 bg-white text-brand-blue">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Title -->
+    <div class="text-xl sm:text-2xl font-semibold mb-6">Monday</div>
+    <!-- Grid of 6 Cards -->
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Card: 2024-25 (12th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2024-25 (12th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Md. Mahbub E Noor</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1102</span> | Room: 6613</div>
         </div>
 
-                    <!-- Semester 1 -->
-                    <h3 id="sem-1"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        1</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Introduction to Computer Fundamental</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        1101</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE1101.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <h3 id="sem-1"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        2</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Data Structures Algorithm</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        1201</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE1101.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> TBA</div>
+          <div class="text-sm">Course: <span class="font-medium">Math-1109</span> | Room: 6613</div>
+        </div>
 
-                    <!-- Semester 3 -->
-                    <h3 id="sem-3"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        3</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Database Management System</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        2101</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE2103.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <!-- Semester 4 -->
-                    <h3 id="sem-3"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        4</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Design Algorithm and Analysis</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        2201</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE2103.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> TBA</div>
+          <div class="text-sm">Course: <span class="font-medium">Phy-1106</span> | Room: Phy Lab</div>
+        </div>
+      </div>
 
-                    <!-- Semester 5 -->
-                    <h3 id="sem-5"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        5</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Software Engineering</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        3101</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE3105.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                              
-                            </tbody>
-                        </table>
-                    </div>
+      <!-- Card: 2023-24 (11th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2023-24 (11th Batch)</div>
 
-                    <!-- Semester 6 -->
-                    <h3 id="sem-6"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        6</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Mathematical Analysis for Computer Science</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        3201</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE3201.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <!-- Semester 7 -->
-                    <h3 id="sem-5"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        7</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Compiler Design and Construction</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        4101</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE3105.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                              
-                            </tbody>
-                        </table>
-                    </div>
-<!-- Semester 8 -->
-                    <h3 id="sem-5"
-                        class="text-xl sm:text-2xl font-semibold mb-3">Semester
-                        8</h3>
-                    <div
-                        class="overflow-x-auto rounded-2xl border border-zinc-200 mb-10">
-                        <table class="min-w-full divide-y divide-zinc-200">
-                            <thead class="bg-zinc-50">
-                                <tr>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Course
-                                        Name</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Code</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Credit</th>
-                                    <th
-                                        class="px-4 sm:px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-zinc-600">Syllabus</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-zinc-100 bg-white">
-                                <tr class="hover:bg-zinc-50">
-                                    <td class="px-4 sm:px-6 py-4">Digital Image Processing</td>
-                                    <td
-                                        class="px-4 sm:px-6 py-4 font-medium text-zinc-700">CSE
-                                        4201</td>
-                                    <td class="px-4 sm:px-6 py-4">3.0</td>
-                                    <td class="px-4 sm:px-6 py-4">
-                                        <a href="syllabus/CSE3105.pdf"
-                                            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white transition">
-                                            View Syllabus
-                                        </a>
-                                    </td>
-                                </tr>
-                              
-                            </tbody>
-                        </table>
-                    </div>
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Md. Samsuddoha</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1201</span> | Room: Programming Lab</div>
+        </div>
 
-                    
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal</div>
+          <div class="text-sm">Course: <span class="font-medium">EEE-1206</span> | Room: DLD Lab</div>
+        </div>
 
-                </div>
-            </section>
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1203</span> | Room: Programming Lab</div>
+        </div>
 
-            <!-- Academic Calendar -->
-            <section id="academic-calendar"
-                class="py-16 bg-zinc-50 text-brand-blue">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="flex items-center justify-between mb-8">
-                        <h2 class="text-2xl sm:text-3xl font-bold">Academic
-                            Calendar</h2>
-                        <a href="calendar.pdf"
-                            class="px-4 py-2 rounded-xl bg-brand-green text-white font-semibold hover:opacity-90 transition">
-                            Download PDF
-                        </a>
-                    </div>
+        <!-- Slot 4 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 03:30 - 05:00</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> TBA</div>
+          <div class="text-sm">Course: <span class="font-medium">EEE-1208</span> | Room: DLD Lab</div>
+        </div>
+      </div>
 
-                    <!-- Timeline cards -->
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div
-                            class="p-6 rounded-2xl bg-white border border-zinc-200">
-                            <div class="text-sm text-zinc-500">Aug 25 – Sep 05,
-                                2025</div>
-                            <h3 class="mt-1 font-semibold">Course Registration
-                                (Fall)</h3>
-                            <p class="mt-2 text-zinc-600">Advising & online
-                                registration for all batches.</p>
-                        </div>
-                        <div
-                            class="p-6 rounded-2xl bg-white border border-zinc-200">
-                            <div class="text-sm text-zinc-500">Sep 08,
-                                2025</div>
-                            <h3 class="mt-1 font-semibold">Classes Begin</h3>
-                            <p class="mt-2 text-zinc-600">Regular classes
-                                commence for Fall semester.</p>
-                        </div>
-                        <div
-                            class="p-6 rounded-2xl bg-white border border-zinc-200">
-                            <div class="text-sm text-zinc-500">Oct 20 – Oct 30,
-                                2025</div>
-                            <h3 class="mt-1 font-semibold">Midterm
-                                Examinations</h3>
-                            <p class="mt-2 text-zinc-600">Midterm exam window
-                                for all theory courses.</p>
-                        </div>
-                        <div
-                            class="p-6 rounded-2xl bg-white border border-zinc-200">
-                            <div class="text-sm text-zinc-500">Dec 07 – Dec 20,
-                                2025</div>
-                            <h3 class="mt-1 font-semibold">Final
-                                Examinations</h3>
-                            <p class="mt-2 text-zinc-600">End-of-semester theory
-                                & lab examinations.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
+      <!-- Card: 2022-23 (10th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2022-23 (10th Batch)</div>
 
-            <!-- Grid of Routine Images (8 semesters) -->
-            <section class="py-8 bg-white">
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Dr. Tania Islam</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2201</span> | Room: Networking Lab</div>
+        </div>
 
-                <div class="px-8 text-3xl font-bold py-3">
-                    Routine
-                </div>
-                <div class="grid gap-6 px-8 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> TBA</div>
+          <div class="text-sm">Course: <span class="font-medium">Math-2211</span> | Room: Networking Lab</div>
+        </div>
+      </div>
 
-                    <!-- Card -->
-                    <article
-                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
-                        <div class="relative overflow-hidden">
-                            <img src="img/calendar.jpg"
-                                alt="AI Workshop 2025"
-                                class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-110 hover:scale-110"
-                                loading="lazy" />
-                        </div>
-                        <div class="p-5">
-                            <h3 class="text-lg font-semibold">AI Workshop
-                                2025</h3>
-                            <p class="mt-1 text-sm text-zinc-600">Hands-on
-                                session on computer vision with guest
-                                speakers.</p>
-                        </div>
-                    </article>
+      <!-- Card: 2021-22 (9th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2021-22 (9th Batch)</div>
 
-                    <!-- Card -->
-                    <article
-                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
-                        <div class="relative overflow-hidden">
-                            <img src="img/contact.jpg"
-                                alt="Hackathon: Green Tech"
-                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
-                                loading="lazy" />
-                        </div>
-                        <div class="p-5">
-                            <h3 class="text-lg font-semibold">Hackathon:
-                                Green Tech</h3>
-                            <p class="mt-1 text-sm text-zinc-600">48-hour
-                                challenge focused on sustainability &
-                                IoT.</p>
-                        </div>
-                    </article>
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3101</span> | Room: Networking Lab</div>
+        </div>
 
-                    <!-- Card -->
-                    <article
-                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
-                        <div class="relative overflow-hidden">
-                            <img src="img/club.jpg"
-                                alt="Research Showcase"
-                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
-                                loading="lazy" />
-                        </div>
-                        <div class="p-5">
-                            <h3 class="text-lg font-semibold">Research
-                                Showcase</h3>
-                            <p class="mt-1 text-sm text-zinc-600">Poster
-                                session featuring final-year capstone
-                                projects.</p>
-                        </div>
-                    </article>
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Md. Samsuddoha</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3103</span> | Room: Programming Lab</div>
+        </div>
 
-                    <!-- Card -->
-                    <article
-                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
-                        <div class="relative overflow-hidden">
-                            <img src="img/gallery-4.jpg"
-                                alt="Orientation 2025"
-                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
-                                loading="lazy" />
-                        </div>
-                        <div class="p-5">
-                            <h3 class="text-lg font-semibold">Orientation
-                                2025</h3>
-                            <p class="mt-1 text-sm text-zinc-600">Welcoming
-                                the new batch with mentors and alumni.</p>
-                        </div>
-                    </article>
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 03:30 - 05:00</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal</div>
+          <div class="text-sm">Course: <span class="font-medium">EEE-3102</span> | Room: 6613</div>
+        </div>
+      </div>
 
-                    <!-- Card -->
-                    <article
-                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
-                        <div class="relative overflow-hidden">
-                            <img src="img/gallery-5.jpg"
-                                alt="Industry Connect"
-                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
-                                loading="lazy" />
-                        </div>
-                        <div class="p-5">
-                            <h3 class="text-lg font-semibold">Industry
-                                Connect</h3>
-                            <p class="mt-1 text-sm text-zinc-600">Tech talks
-                                and hiring drives with partner
-                                companies.</p>
-                        </div>
-                    </article>
+      <!-- Card: 2020-21 (8th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2020-21 (8th Batch)</div>
 
-                    <!-- Card -->
-                    <article
-                        class="rounded-2xl border border-zinc-200 overflow-hidden hover:shadow-lg transition">
-                        <div class="relative overflow-hidden">
-                            <img src="img/gallery-6.jpg" alt="CSE Fest"
-                                class="h-56 w-full object-cover transition-transform duration-500 hover:scale-110"
-                                loading="lazy" />
-                        </div>
-                        <div class="p-5">
-                            <h3 class="text-lg font-semibold">CSE Fest</h3>
-                            <p
-                                class="mt-1 text-sm text-zinc-600">Programming
-                                contests, gaming, and cultural events.</p>
-                        </div>
-                    </article>
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Dr. Tania Islam</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3208</span> | Room: IoT Lab</div>
+        </div>
 
-                </div>
-            </section>
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Md. Mahbub E Noor</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3201</span> | Room: IoT Lab</div>
+        </div>
+      </div>
 
-        </main>
+      <!-- Card: 2019-20 (7th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2019-20 (7th Batch)</div>
 
-        <!-- Footer -->
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-4226</span> | Room: IoT Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30</div>
+          <div class="flex items-center gap-2 text-sm"><i class="fas fa-user text-green-600"></i> Dr. Tania Islam</div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-4214</span> | Room: Mobile Computing Lab</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="routine" class="py-6 bg-white text-brand-blue">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Title -->
+    <div class="text-xl sm:text-2xl font-semibold mb-6">Tueday</div>
+    <!-- Grid of 6 Cards -->
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Card Example: 2024-25 (12th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2024-25 (12th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1103</span> | Room: 6613</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Mahbub E Noor
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1101</span> | Room: 6613</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Math-1109</span> | Room: 6613</div>
+        </div>
+
+        <!-- Slot 4 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Chem-1108</span> | Room: Chem Lab</div>
+        </div>
+      </div>
+
+      <!-- Card Example: 2023-24 (11th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2023-24 (11th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1204</span> | Room: Programming Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">EEE-1207</span> | Room: Programming Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Math-1209</span> | Room: Programming Lab</div>
+        </div>
+      </div>
+
+      <!-- Card Example: 2022-23 (10th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2022-23 (10th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2208</span> | Room: 6613</div>
+        </div>
+      </div>
+
+      <!-- Card Example: 2021-22 (9th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2021-22 (9th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Mahbub E Noor
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3107</span> | Room: IoT Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Hum-3111</span> | Room: IoT Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3105</span> | Room: Networking Lab</div>
+        </div>
+      </div>
+
+      <!-- Card Example: 2020-21 (8th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2020-21 (8th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3212</span> | Room: Networking Lab</div>
+        </div>
+      </div>
+
+      <!-- Card Example: 2019-20 (7th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2019-20 (7th Batch)</div>
+        
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Tania Islam
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-4213</span> | Room: Networking Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Md Manjur Ahmed
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-4201</span> | Room: IoT Lab</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="routine" class="py-6 bg-white text-brand-blue">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Title -->
+    <div class="text-xl sm:text-2xl font-semibold mb-6">Wednesday</div>
+    <!-- Grid of Cards -->
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Card: 2024-25 (12th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2024-25 (12th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1104</span> | Room: 6613</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Chem-1107</span> | Room: 6613</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">PHY-1105</span> | Room: 6613</div>
+        </div>
+      </div>
+
+      <!-- Card: 2023-24 (11th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2023-24 (11th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Samsuddoha
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1201</span> | Room: Programming Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">EEE-1205</span> | Room: Programming Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">STAT-1211</span> | Room: Programming Lab</div>
+        </div>
+      </div>
+
+      <!-- Card: 2022-23 (10th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2022-23 (10th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Tania Islam
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2202</span> | Room: Networking Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Math-2211</span> | Room: Networking Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2207</span> | Room: Networking Lab</div>
+        </div>
+      </div>
+
+      <!-- Card: 2021-22 (9th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2021-22 (9th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Samsuddoha
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3103</span> | Room: Programming Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3106</span> | Room: Networking Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Tania Islam
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3114</span> | Room: DLD Lab</div>
+        </div>
+      </div>
+
+      <!-- Card: 2020-21 (8th Batch) -->
+<div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+  <div class="font-semibold text-lg mb-4">2020-21 (8th Batch)</div>
+
+  <!-- Slot 1 -->
+  <div class="mb-4">
+    <div class="flex items-center gap-2 text-sm">
+      <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+    </div>
+    <div class="flex items-center gap-2 text-sm">
+      <i class="fas fa-user text-green-600"></i> Dr. Tania Islam
+    </div>
+    <div class="text-sm">Course: <span class="font-medium">CSE-3207</span> | Room: IoT Lab</div>
+  </div>
+
+  <!-- Slot 2 -->
+  <div class="mb-4">
+    <div class="flex items-center gap-2 text-sm">
+      <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+    </div>
+    <div class="flex items-center gap-2 text-sm">
+      <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+    </div>
+    <div class="text-sm">Course: <span class="font-medium">CSE-3209</span> | Room: IoT Lab</div>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+<section id="routine-thursday" class="py-8 bg-white text-brand-blue">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Title -->
+    <div class="text-xl sm:text-2xl font-semibold mb-6">Thursday</div>
+
+    <!-- Grid of Cards -->
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Card: 2024-25 (12th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2024-25 (12th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 12:00
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Competitive Programming</span></div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">ENG-1108</span> | Room: 6613</div>
+        </div>
+      </div>
+
+      <!-- Card: 2023-24 (11th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2023-24 (11th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">EEE-1207</span> | Room: Programming Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Samsuddoha
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1202</span> | Room: Programming Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-1203</span> | Room: Programming Lab</div>
+        </div>
+      </div>
+
+      <!-- Card: 2022-23 (10th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2022-23 (10th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Md Manjur Ahmed
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2203</span> | Room: Networking Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Samsuddoha
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-2210</span> | Room: Networking Lab</div>
+        </div>
+      </div>
+
+      <!-- Card: 2021-22 (9th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2021-22 (9th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3105</span> | Room: Networking Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Hum-3109</span> | Room: IoT Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> TBA
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">Hum-3111</span> | Room: IoT Lab</div>
+        </div>
+      </div>
+
+      <!-- Card: 2020-21 (8th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2020-21 (8th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 09:00 - 10:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Tania Islam
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3206</span> | Room: DLD Lab</div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 12:00 - 01:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Rahat Hossain Faisal
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3210</span> | Room: IoT Lab</div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 02:00 - 03:30
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Dr. Md Manjur Ahmed
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-3203</span> | Room: IoT Lab</div>
+        </div>
+      </div>
+
+      <!-- Card: 2019-20 (7th Batch) -->
+      <div class="border border-zinc-300 rounded-2xl p-6 hover:shadow-md transition bg-white">
+        <div class="font-semibold text-lg mb-4">2019-20 (7th Batch)</div>
+
+        <!-- Slot 1 -->
+        <div class="mb-4">
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-clock text-blue-600"></i> 10:30 - 12:00
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <i class="fas fa-user text-green-600"></i> Md. Rashid Al Asif
+          </div>
+          <div class="text-sm">Course: <span class="font-medium">CSE-4225</span> | Room: 6613</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  </div>
+ </section>
+
+</main>
+
+    <!-- Footer -->
     <footer class="bg-brand-navy text-brand-white mt-20">
       <div
         class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"
@@ -798,45 +2875,55 @@
       </div>
     </footer>
 
-        <!-- Custom utilities -->
-        <style>
-      .nav-link { @apply px-3 py-2 rounded-lg text-sm font-medium text-brand-white hover:bg-brand-green transition; }
-      .nav-link-active { @apply px-3 py-2 rounded-lg text-sm font-semibold bg-brand-yellow text-brand-navy; }
-      .mobile-link { @apply block px-3 py-2 rounded-lg text-sm font-medium text-brand-white/90 hover:bg-white/10 transition; }
-      .footer-link { @apply text-brand-white/80 hover:text-brand-yellow transition; }
-      .social-icon { @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-white/10 hover:bg-brand-green transition; }
+    <!-- Custom utilities -->
+    <style>
+      .nav-link {
+        @apply px-3 py-2 rounded-lg text-sm font-medium text-brand-white hover:bg-brand-green transition;
+      }
+      .nav-link-active {
+        @apply px-3 py-2 rounded-lg text-sm font-semibold bg-brand-yellow text-brand-navy;
+      }
+      .mobile-link {
+        @apply block px-3 py-2 rounded-lg text-sm font-medium text-brand-white/90 hover:bg-white/10 transition;
+      }
+      .footer-link {
+        @apply text-brand-white/80 hover:text-brand-yellow transition;
+      }
+      .social-icon {
+        @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-white/10 hover:bg-brand-green transition;
+      }
     </style>
 
-        <!-- Toggle script -->
-        <script>
-      const menuBtn = document.getElementById('menuBtn');
-      const mobileMenu = document.getElementById('mobileMenu');
-      const iconOpen = document.getElementById('iconOpen');
-      const iconClose = document.getElementById('iconClose');
+    <!-- Toggle script -->
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const iconOpen = document.getElementById("iconOpen");
+      const iconClose = document.getElementById("iconClose");
 
       function toggleMenu() {
-        const isHidden = mobileMenu.classList.contains('hidden');
-        mobileMenu.classList.toggle('hidden');
-        menuBtn.setAttribute('aria-expanded', String(isHidden));
-        iconOpen.classList.toggle('hidden');
-        iconClose.classList.toggle('hidden');
+        const isHidden = mobileMenu.classList.contains("hidden");
+        mobileMenu.classList.toggle("hidden");
+        menuBtn.setAttribute("aria-expanded", String(isHidden));
+        iconOpen.classList.toggle("hidden");
+        iconClose.classList.toggle("hidden");
       }
 
-      menuBtn?.addEventListener('click', toggleMenu);
+      menuBtn?.addEventListener("click", toggleMenu);
 
       // Close on ESC
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !mobileMenu.classList.contains("hidden")) {
           toggleMenu();
         }
       });
 
       // Close when clicking a link (optional)
-      mobileMenu?.querySelectorAll('a').forEach((a) => {
-        a.addEventListener('click', () => {
-          if (!mobileMenu.classList.contains('hidden')) toggleMenu();
+      mobileMenu?.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          if (!mobileMenu.classList.contains("hidden")) toggleMenu();
         });
       });
     </script>
-    </body>
+  </body>
 </html>
